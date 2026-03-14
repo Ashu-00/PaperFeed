@@ -3,6 +3,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from dotenv import load_dotenv
+from routers import onboard, feed, paper, signal
 
 load_dotenv()
 
@@ -21,6 +22,11 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+app.include_router(onboard.router)
+app.include_router(feed.router)
+app.include_router(paper.router)
+app.include_router(signal.router)
 
 @app.get("/health")
 async def health():
