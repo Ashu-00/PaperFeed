@@ -9,6 +9,8 @@
 - [x] **Brainstorming & design decisions** — stack, recommender approach, data sources chosen
 - [x] **Design spec** written, reviewed (2 passes), and approved by user
   - Location: `docs/superpowers/specs/2026-03-13-paperfeed-design.md`
+- [x] **Full implementation** — all 20 tasks complete, 61 tests passing (39 backend + 22 frontend)
+- [ ] **Push to remote** — repo: `https://github.com/Ashu-00/PaperFeed.git`
 
 ## Next Steps (Todos)
 
